@@ -1,6 +1,6 @@
 # The models in models.pack
 
-All of them from [Pokemon-3D-api/assets](https://github.com/Pokemon-3D-api/assets), by Sudhanshu Ambastha and contributors, and changed for the game: posed, partly repainted and simplified, and converted to its format. Author, licence and source are what each file says.
+All of them from [Pokemon-3D-api/assets](https://github.com/Pokemon-3D-api/assets), by Sudhanshu Ambastha and contributors, and changed for the game: posed, partly repainted and simplified, and converted to its format. Their textures are the same pictures without the loss, from the files they were optimised from, kept in the same author's earlier [Sudhanshu-Ambastha/Pokemon-3D-api](https://github.com/Sudhanshu-Ambastha/Pokemon-3D-api/tree/eaccd7e5e9522623d6d41249131a0aeb676388da/models/glb/regular). Author, licence and source are what each file says.
 
 | Pokémon | File | Author | Licence | Source |
 |---|---|---|---|---|
