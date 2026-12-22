@@ -10,4 +10,4 @@ On this branch, beside this repository's own files, `models.pack` is the file th
 
 To install it by hand (a console without a connection), copy `models.pack` into the game's data folder.
 
-`models.pack`: 50,932,801 bytes, SHA-256 `9a06db3e18ab8751bd52881490a2b26780def9715507420fd8fa3801e00af25c`
+`models.pack`: 50,947,090 bytes, SHA-256 `82d67d3867581be9e17fe6edafc91b68bd72eae9b9331860f8535f028751dbea`
