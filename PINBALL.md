@@ -11,4 +11,4 @@ They are made from 308 files of this repository (`models/opt/regular` on `main`)
 To install them by hand (a console without a connection), copy them into the game's data folder.
 
 - `models.pack`: 50,947,090 bytes, SHA-256 `82d67d3867581be9e17fe6edafc91b68bd72eae9b9331860f8535f028751dbea`
-- `models-gb.pack`: 29,252,915 bytes, SHA-256 `018b46d9144b17df26ad9aa582a0eca8d63e75746dad5be4660f122fa7b57e11`
+- `models-gb.pack`: 29,254,484 bytes, SHA-256 `6be502889ebc6f2b4ce6e4f53ca72762f57e1a3a77b37f06aba9a8b7209a5823`
